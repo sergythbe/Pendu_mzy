@@ -51,3 +51,6 @@ button {
     opacity: 1;
     color: green;
 }
+.alert{
+    color: red;
+}
