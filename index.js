@@ -44,7 +44,7 @@ function validerMot() {
         e.preventDefault()
     }
     )
-    tentative = inputReponse.value;
+    tentative = inputReponse.value.toLowerCase();
     console.log(tentative)
 
     for (let i = 0; i < motADeviner.length; i++) {
